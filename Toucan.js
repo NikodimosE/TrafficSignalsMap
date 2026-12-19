@@ -21,6 +21,16 @@ function addToucan(map) {
       installDate: 'June 2020',
       notes: 'Used during TT to control traffic on the Access Road'
     },
+	  
+    {
+      id: 'TOU-002',
+      name: 'Bridge Road',
+	  type: 'Toucan Crossing',
+      latlng: '54.14660174721525, -4.484405318694402',
+      makeModel: 'Telent 4G',
+      installDate: 'January 2017',
+      notes: 'Provisional Toucan Crossing yet to be constructed'
+    },
   ];
 	
 	
