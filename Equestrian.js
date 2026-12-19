@@ -3,13 +3,7 @@ console.log('✅ Signals.js loaded');
 function addEquestrian(map) {
   const signals = [
     {
-      id: 'EQU-000',
-      name: 'Glen Darragh Road',
-	  type: 'Equestrian Crossing',
-      latlng: '54.17440494658427, -4.557083134386956',
-      makeModel: 'Telent 4G',
-      installDate: 'November 2022',
-      notes: ' '
+      
     },
   ];
 	
