@@ -31,6 +31,17 @@ function addToucan(map) {
       installDate: 'January 2017',
       notes: 'Provisional Toucan Crossing yet to be constructed'
     },
+	  
+	{ 
+	id: 'TOU-003',
+      name: 'Glen Darragh Road',
+	  type: 'Toucan Crossing',
+      latlng: '54.17440494658427, -4.557083134386956',
+      makeModel: 'Telent 4G',
+      installDate: 'November 2022',
+      notes: 'Has High-level Pedestrian Push Button Units for Equestrians'
+	
+	},
   ];
 	
 	
